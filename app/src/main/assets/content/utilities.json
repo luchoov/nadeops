@@ -1,0 +1,204 @@
+{
+  "contentVersion": 5,
+  "utilities": [
+    {
+      "id": "mirage_t_window_instant_w_jumpthrow",
+      "mapId": "mirage",
+      "side": "T",
+      "utilityType": "smoke",
+      "name": "Window Instant Spawn 1",
+      "description": "Mirage instant window smoke from spawn 1.\nReference the screenshot and throw while moving.",
+      "startZone": "T Spawn",
+      "targetZone": "Window",
+      "technique": "W + Jumpthrow",
+      "difficulty": "medium",
+      "timing": "spawn",
+      "isInstant": true,
+      "tags": [
+        "instant",
+        "window",
+        "instant_window_smoke",
+        "spawn",
+        "mid_control"
+      ],
+      "media": [
+        {
+          "id": "mirage_window_spawn_1",
+          "type": "image",
+          "assetPath": "media/utilities/mirage_t_window_instant_spawn_1.jpg",
+          "orderIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "mirage_t_window_instant_jumpthrow",
+      "mapId": "mirage",
+      "side": "T",
+      "utilityType": "smoke",
+      "name": "Window Instant Spawn 2",
+      "description": "Mirage instant window smoke from spawn 2.\nReference the screenshot and throw while moving.",
+      "startZone": "T Spawn",
+      "targetZone": "Window",
+      "technique": "W + Jumpthrow",
+      "difficulty": "easy",
+      "timing": "spawn",
+      "isInstant": true,
+      "tags": [
+        "instant",
+        "window",
+        "instant_window_smoke",
+        "spawn",
+        "mid_control"
+      ],
+      "media": [
+        {
+          "id": "mirage_window_spawn_2",
+          "type": "image",
+          "assetPath": "media/utilities/mirage_t_window_instant_spawn_2.jpg",
+          "orderIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "mirage_t_window_instant_crouch_jumpthrow",
+      "mapId": "mirage",
+      "side": "T",
+      "utilityType": "smoke",
+      "name": "Window Instant Spawn 3",
+      "description": "Mirage instant window smoke from spawn 3.\nReference the screenshot and throw while moving.",
+      "startZone": "T Spawn",
+      "targetZone": "Window",
+      "technique": "W + Jumpthrow",
+      "difficulty": "medium",
+      "timing": "spawn",
+      "isInstant": true,
+      "tags": [
+        "instant",
+        "window",
+        "instant_window_smoke",
+        "spawn",
+        "mid_control"
+      ],
+      "media": [
+        {
+          "id": "mirage_window_spawn_3",
+          "type": "image",
+          "assetPath": "media/utilities/mirage_t_window_instant_spawn_3.jpg",
+          "orderIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "mirage_t_window_instant_shift_jumpthrow",
+      "mapId": "mirage",
+      "side": "T",
+      "utilityType": "smoke",
+      "name": "Window Instant Spawn 4",
+      "description": "Mirage instant window smoke from spawn 4.\nReference the screenshot and throw while moving.",
+      "startZone": "T Spawn",
+      "targetZone": "Window",
+      "technique": "W + Jumpthrow",
+      "difficulty": "easy",
+      "timing": "spawn",
+      "isInstant": true,
+      "tags": [
+        "instant",
+        "window",
+        "instant_window_smoke",
+        "spawn",
+        "mid_control"
+      ],
+      "media": [
+        {
+          "id": "mirage_window_spawn_4",
+          "type": "image",
+          "assetPath": "media/utilities/mirage_t_window_instant_spawn_4.jpg",
+          "orderIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "mirage_t_window_instant_run_jumpthrow",
+      "mapId": "mirage",
+      "side": "T",
+      "utilityType": "smoke",
+      "name": "Window Instant Spawn 5",
+      "description": "Mirage instant window smoke from spawn 5.\nReference the screenshot and throw while moving.",
+      "startZone": "T Spawn",
+      "targetZone": "Window",
+      "technique": "W + Jumpthrow",
+      "difficulty": "hard",
+      "timing": "spawn",
+      "isInstant": true,
+      "tags": [
+        "instant",
+        "window",
+        "instant_window_smoke",
+        "spawn",
+        "mid_control"
+      ],
+      "media": [
+        {
+          "id": "mirage_window_spawn_5",
+          "type": "image",
+          "assetPath": "media/utilities/mirage_t_window_instant_spawn_5.jpg",
+          "orderIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "mirage_general_trashcan_topmid_smoke",
+      "mapId": "mirage",
+      "side": "GENERAL",
+      "utilityType": "smoke",
+      "name": "Trashcan to Top Mid Smoke",
+      "description": "Line up at the trashcan in spawn.\nLeft click throw for top mid coverage.",
+      "startZone": "Spawn Trashcan",
+      "targetZone": "Top Mid",
+      "technique": "Left Click",
+      "difficulty": "easy",
+      "timing": "spawn",
+      "isInstant": false,
+      "tags": [
+        "general",
+        "spawn",
+        "mid_control"
+      ],
+      "media": [
+        {
+          "id": "mirage_general_trashcan_topmid_smoke_1",
+          "type": "image",
+          "assetPath": "media/utilities/mirage_general_trashcan_topmid_smoke.jpg",
+          "orderIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "mirage_general_trashcan_connector_smoke",
+      "mapId": "mirage",
+      "side": "GENERAL",
+      "utilityType": "smoke",
+      "name": "Trashcan to Connector Smoke",
+      "description": "Line up at the trashcan in spawn.\nJumpthrow for connector coverage.",
+      "startZone": "Spawn Trashcan",
+      "targetZone": "Connector",
+      "technique": "Jumpthrow",
+      "difficulty": "easy",
+      "timing": "spawn",
+      "isInstant": false,
+      "tags": [
+        "general",
+        "spawn",
+        "mid_control"
+      ],
+      "media": [
+        {
+          "id": "mirage_general_trashcan_connector_smoke_1",
+          "type": "image",
+          "assetPath": "media/utilities/mirage_general_trashcan_connector_smoke.jpg",
+          "orderIndex": 0
+        }
+      ]
+    }
+  ]
+}

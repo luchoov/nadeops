@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+option java_package = "com.nadeops.app";
+option java_multiple_files = true;
+
+message UserPreferences {
+  ThemeMode theme = 1;
+  bool autoplay_video = 2;
+  bool mute_video = 3;
+  DefaultSide default_side = 4;
+  SortMode sort_mode = 5;
+  bool default_only_instants = 6;
+  repeated string default_context_tags = 7;
+}
+
+enum ThemeMode {
+  THEME_MODE_UNSPECIFIED = 0;
+  THEME_MODE_SYSTEM = 1;
+  THEME_MODE_LIGHT = 2;
+  THEME_MODE_DARK = 3;
+}
+
+enum DefaultSide {
+  DEFAULT_SIDE_UNSPECIFIED = 0;
+  DEFAULT_SIDE_ANY = 1;
+  DEFAULT_SIDE_T = 2;
+  DEFAULT_SIDE_CT = 3;
+  DEFAULT_SIDE_GENERAL = 4;
+}
+
+enum SortMode {
+  SORT_MODE_UNSPECIFIED = 0;
+  SORT_MODE_MAP_ORDER = 1;
+  SORT_MODE_NAME = 2;
+  SORT_MODE_DIFFICULTY = 3;
+  SORT_MODE_RECENT = 4;
+}
+

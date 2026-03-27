@@ -1,0 +1,47 @@
+{
+  "contentVersion": 3,
+  "maps": [
+    {
+      "id": "ancient",
+      "name": "Ancient",
+      "imageAsset": "media/maps/ancient.png",
+      "orderIndex": 0
+    },
+    {
+      "id": "anubis",
+      "name": "Anubis",
+      "imageAsset": "media/maps/anubis.png",
+      "orderIndex": 1
+    },
+    {
+      "id": "dust2",
+      "name": "Dust 2",
+      "imageAsset": "media/maps/dust2.png",
+      "orderIndex": 2
+    },
+    {
+      "id": "inferno",
+      "name": "Inferno",
+      "imageAsset": "media/maps/inferno.png",
+      "orderIndex": 3
+    },
+    {
+      "id": "mirage",
+      "name": "Mirage",
+      "imageAsset": "media/maps/mirage.png",
+      "orderIndex": 4
+    },
+    {
+      "id": "nuke",
+      "name": "Nuke",
+      "imageAsset": "media/maps/nuke.png",
+      "orderIndex": 5
+    },
+    {
+      "id": "overpass",
+      "name": "Overpass",
+      "imageAsset": "media/maps/overpass.png",
+      "orderIndex": 6
+    }
+  ]
+}
